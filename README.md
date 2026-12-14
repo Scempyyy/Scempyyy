@@ -1,18 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D16,35:0F172A,70:0284C7,100:38BDF8&height=200&section=header&text=PRANAV%20SHARMA&fontSize=48&fontColor=F8FAFC&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Mobile%20%E2%80%A2%20Local%20AI%20%E2%80%A2%20Computer%20Vision&descAlignY=61&descSize=14" width="100%" alt="Pranav Sharma profile banner"/>
+<h1>PRANAV SHARMA <span style="font-weight:400;">(@Scempyyy)</span></h1>
+
+<p><strong>Software &amp; Systems Engineer</strong> · Local-First AI · Mobile Architecture · Security Engineering</p>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+production+mobile+apps+%26+local-first+AI+systems;Creator+of+StereoHeaven,+FreeLLMAPI,+Roborabbit+2.0+%26+EvoRyz;635+LLM+endpoints+routed+%C2%B7+30+zero-dependency+Phalanx+tools;Simplicity+is+prerequisite+for+reliability+%E2%80%94+Dijkstra" alt="Typing introduction"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=800&lines=Software+Engineer+%26+Systems+Builder+%E2%9A%A1;Building+production+mobile+apps+%26+local-first+AI+%F0%9F%93%B1;Creator+of+EvoRyz+(APK+v1.0.0)+%26+Android+Privacy+Auditor+%F0%9F%9B%A1%EF%B8%8F;Real-time+computer+vision+%26+neural+voice+assistants+%F0%9F%91%81%EF%B8%8F;Simplicity+is+prerequisite+for+reliability+%E2%80%94+Dijkstra+%F0%9F%9A%80" alt="Typing introduction"/>
-
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-scempyy.me-0284C7?style=flat-square&logo=google-chrome&logoColor=white)](https://scempyy.me)
-[![Resume](https://img.shields.io/badge/Resume-CV_PDF-0EA5E9?style=flat-square&logo=adobe-acrobat-reader&logoColor=white)](https://scempyy.me/assets/Pranav_Sharma_CV.pdf)
-[![Email](https://img.shields.io/badge/Email-business.scempyy%40outlook.com-6366F1?style=flat-square&logo=microsoft-outlook&logoColor=white)](mailto:business.scempyy@outlook.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Scempyyy-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/Scempyyy)
-[![Instagram](https://img.shields.io/badge/Instagram-@scempyy__-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/scempyy_/)
+[![Portfolio](https://img.shields.io/badge/scempyy.me-090D16?style=flat-square&logo=google-chrome&logoColor=38BDF8)](https://scempyy.me)
+[![Resume](https://img.shields.io/badge/Resume_PDF-090D16?style=flat-square&logo=adobe-acrobat-reader&logoColor=0EA5E9)](https://scempyy.me/assets/Pranav_Sharma_CV.pdf)
+[![Email](https://img.shields.io/badge/Email-090D16?style=flat-square&logo=microsoft-outlook&logoColor=6366F1)](mailto:business.scempyy@outlook.com)
+[![Instagram](https://img.shields.io/badge/@scempyy__-090D16?style=flat-square&logo=instagram&logoColor=E4405F)](https://www.instagram.com/scempyy_/)
 ![Status](https://img.shields.io/badge/Status-Building_%26_Shipping-10B981?style=flat-square)
 
 </div>
@@ -21,7 +20,7 @@
 
 ## 👨‍💻 About Me
 
-I am a software engineer and AI/ML builder focused on practical, high-reliability software. I love understanding systems down to the fundamentals—from privacy-preserving static code analysis and cross-platform mobile architectures to real-time computer vision safety systems and local neural voice AI companions.
+I am a software engineer and AI/ML builder focused on practical, high-reliability systems—from privacy-preserving APK static analysis and multi-device voice AI orchestration to 320kbps cross-platform music ecosystems and high-throughput LLM gateways.
 
 ```bash
 ┌──[ pranav@scempyy ] - [~]
@@ -31,14 +30,16 @@ I am a software engineer and AI/ML builder focused on practical, high-reliabilit
   "handle": "@Scempyyy",
   "role": "Software & Systems Engineer",
   "focus_areas": [
-    "Cross-Platform Mobile (React Native / Expo / Kotlin)",
-    "Local-First Static Analysis & Privacy Engineering",
-    "Real-Time Computer Vision (OpenCV / MediaPipe)",
-    "Edge & Voice AI Systems (Piper TTS / Low-Latency LLMs)"
+    "Multi-Device AI & Orchestration (Roborabbit 2.0 / FreeLLMAPI / Piper TTS)",
+    "Mobile & Audio Ecosystems (React Native / Kotlin / Media3 / Jetpack Compose)",
+    "Local-First Security & Static Analysis (Privacy Auditor / Phalanx Suite)",
+    "Real-Time Computer Vision (OpenCV / MediaPipe 478 Landmarks)"
   ],
-  "shipped_releases": [
-    "EvoRyz v1.0.0 (Production APK)",
-    "Android Privacy Auditor v1.0.0 (Production APK)"
+  "shipped_builds": [
+    "StereoHeaven (Web, PWA & Native Android APK)",
+    "FreeLLMAPI (34 Providers · 635 Model Endpoints · /v1 Proxy)",
+    "Roborabbit 2.0 (Laptop · Server · Mobile JARVIS Mesh)",
+    "EvoRyz v1.0.0 & Android Privacy Auditor v1.0.0 (APKs)"
   ],
   "philosophy": "Understand the fundamentals. Build with intent. Ship reliably."
 }
@@ -48,13 +49,15 @@ I am a software engineer and AI/ML builder focused on practical, high-reliabilit
 
 ## 🌟 Featured Engineering Projects
 
-| Project | Description | Tech Stack | Status / Release |
+| Project | Description | Tech Stack | Link |
 |---|---|---|:---:|
-| **[EvoRyz](https://github.com/Scempyyy/EvoRyz)** | Production personal growth and accountability mobile app featuring a 100-day Winter Arc challenge engine, encrypted personal journal, friend accountability networks, and offline-first storage sync. | `React Native` `Expo SDK 51` `Supabase` `TypeScript` `Zustand` | [![APK](https://img.shields.io/badge/Release-APK_v1.0.0-10B981?style=flat-square&logo=android&logoColor=white)](https://github.com/Scempyyy/EvoRyz/releases/tag/v1.0.0) |
-| **[Android Privacy Auditor](https://github.com/Scempyyy/privacy-auditor)** | Local-first static analysis platform for Android APKs. Decompiles manifests, categorizes runtime permissions by privacy risk, fingerprints 3rd-party ad/tracking SDKs, and computes transparent safety scores without cloud uploads. | `Python` `FastAPI` `Next.js 14` `Jetpack Compose` `Tailwind` | [![APK](https://img.shields.io/badge/Release-APK_v1.0.0-8B5CF6?style=flat-square&logo=android&logoColor=white)](https://github.com/Scempyyy/privacy-auditor/releases/tag/v1.0.0) |
-| **[NeuroDrive AI (Driver Safety)](https://github.com/Scempyyy/driver-security-system)** | Real-time computer vision driver safety system integrating facial landmark analysis (EAR, MAR, PERCLOS metrics, head pose estimation) with high-frequency WebSocket telemetry to a Vite dashboard. | `MediaPipe` `OpenCV` `Python` `TypeScript` `Vite` `WebSockets` | [![Source](https://img.shields.io/badge/Code-Repository-0284C7?style=flat-square&logo=github&logoColor=white)](https://github.com/Scempyyy/driver-security-system) |
-| **[RoboRabbit](https://github.com/Scempyyy/Roborabbit)** | Autonomous voice AI companion with low-latency local neural TTS (Piper), computer screen perception, browser automation, and resilient multi-model failover orchestration between Gemini and Groq. | `Python 3.11` `Piper TTS` `FastAPI` `WebSockets` `Groq` | [![Source](https://img.shields.io/badge/Code-Repository-EC4899?style=flat-square&logo=github&logoColor=white)](https://github.com/Scempyyy/Roborabbit) |
-| **[Developer Portfolio](https://github.com/Scempyyy/portfolio)** | Minimalist cyberpunk engineering showcase and interactive terminal portfolio featuring web audio triggers, responsive card modals, and live project demos. | `Vanilla JavaScript` `CSS Tokens` `Web Audio` `GitHub Pages` | [![Live](https://img.shields.io/badge/Live-scempyy.me-0EA5E9?style=flat-square&logo=google-chrome&logoColor=white)](https://scempyy.me) |
+| **[StereoHeaven](https://github.com/Scempyyy/stereoheaven)** | 320kbps cloud music ecosystem across Web, PWA, and native Android (Media3) with synced lyrics, Dual Shuffle, crossfade, 5-band Studio EQ, and live Party Aux DJ. | `JavaScript` `Kotlin / Media3` `Web Audio` `PWA` | [![Live](https://img.shields.io/badge/Live-Player-8B5CF6?style=flat-square&logo=musicbrainz&logoColor=white)](https://scempyy.me/music/) |
+| **[FreeLLMAPI](https://github.com/Scempyyy/freellmapi)** | Unified OpenAI-compatible `/v1` gateway aggregating **34 free LLM providers** and **635 model endpoints** with encrypted keys, smart routing, and automatic failover. | `Node.js` `Docker` `OpenAI /v1` `Failover` | [![Source](https://img.shields.io/badge/Code-Repository-14B8A6?style=flat-square&logo=github&logoColor=white)](https://github.com/Scempyyy/freellmapi) |
+| **[Roborabbit 2.0](https://github.com/Scempyyy/roborabbit-2.0)** | Personal JARVIS AI assistant orchestrating Laptop, Server, and Mobile with local Piper neural TTS, screen perception, Tailscale mesh, and Wake-on-LAN control. | `Python 3.11` `Piper TTS` `FastAPI` `WebSockets` | [![Source](https://img.shields.io/badge/Code-Repository-EC4899?style=flat-square&logo=github&logoColor=white)](https://github.com/Scempyyy/roborabbit-2.0) |
+| **[EvoRyz](https://github.com/Scempyyy/EvoRyz)** | Personal growth & accountability app featuring a 100-day Winter Arc challenge engine, encrypted offline-first journal, AI mentor, and Supabase sync. | `React Native` `Expo` `TypeScript` `Supabase` | [![APK](https://img.shields.io/badge/Release-APK_v1.0.0-10B981?style=flat-square&logo=android&logoColor=white)](https://github.com/Scempyyy/EvoRyz/releases/tag/v1.0.0) |
+| **[Android Privacy Auditor](https://github.com/Scempyyy/privacy-auditor)** | Local-first static analysis platform for Android APKs. Decodes manifests, fingerprints tracking SDKs, and computes contextual risk scores without cloud uploads. | `Kotlin` `Jetpack Compose` `FastAPI` `Next.js` | [![APK](https://img.shields.io/badge/Release-APK_v1.0.0-8B5CF6?style=flat-square&logo=android&logoColor=white)](https://github.com/Scempyyy/privacy-auditor/releases/tag/v1.0.0) |
+| **[NeuroDrive AI](https://github.com/Scempyyy/driver-security-system)** | Real-time computer vision driver safety system tracking 478 MediaPipe facial landmarks (EAR, MAR, PERCLOS, head pose) with escalating alerts. Tech Fest Runner-Up. | `Python` `OpenCV` `MediaPipe` `Vite` | [![Source](https://img.shields.io/badge/Code-Repository-0284C7?style=flat-square&logo=github&logoColor=white)](https://github.com/Scempyyy/driver-security-system) |
+| **[scempyy.me](https://github.com/Scempyyy/portfolio)** | Personal command hub and portfolio integrating `/about/`, `/admin/` (Wake-on-LAN & telemetry), `/music/` (StereoHeaven), `/browser/`, and `/admin/radio/`. | `JavaScript` `HTML/CSS` `WebGL/Canvas` `Pages` | [![Live](https://img.shields.io/badge/Live-scempyy.me-0EA5E9?style=flat-square&logo=google-chrome&logoColor=white)](https://scempyy.me) |
 
 ---
 
