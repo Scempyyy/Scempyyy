@@ -112,10 +112,6 @@ Software & systems engineer focused on **local-first AI, privacy engineering, cr
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Scempyyy&theme=github_dark" alt="GitHub Profile & Year Activity" width="100%" />
-
-<br/><br/>
-
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Scempyyy&theme=github_dark" height="185" alt="GitHub stats"/>
 &nbsp;
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Scempyyy&theme=github_dark" height="185" alt="Top languages"/>
