@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:090b0f,50:0d1117,100:13202c&height=160&section=header&text=PRANAV%20SHARMA&fontSize=42&fontColor=f0f4f8&fontAlignY=42&desc=Software%20%26%20Systems%20Engineer%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20Mobile%20%E2%80%A2%20Local-First%20Security&descAlignY=68&descSize=13&descColor=2dd4bf" width="100%" alt="Pranav Sharma — Scempyy"/>
+<img src="./assets/banner.svg" width="100%" alt="Pranav Sharma — Scempyy"/>
 
 <br/>
 

@@ -19,7 +19,7 @@
   <!-- KPI 1: Contributions -->
   <rect x="16" y="56" width="193" height="94" rx="8" fill="#131820" stroke="#262c36"/>
   <text x="30" y="78" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="500">CONTRIBUTIONS</text>
-  <text x="30" y="114" fill="#f0f4f8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="28" font-weight="700">7,596</text>
+  <text x="30" y="114" fill="#f0f4f8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="28" font-weight="700">7,719</text>
   <text x="30" y="136" fill="#2dd4bf" font-family="ui-monospace, Menlo, monospace" font-size="11">Verified Activity</text>
 
   <!-- KPI 2: Longest Streak -->
