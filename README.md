@@ -14,29 +14,15 @@
 
 ---
 
-### About
+### TL;DR
 
-Software & systems engineer focused on **local-first AI, privacy engineering, cross-platform mobile, and real-time computer vision**. I build end-to-end systems from low-level Linux tooling and OpenAI-compatible gateways to signed Android APKs.
+**Pranav Sharma** (`@Scempyyy`) — Software & systems engineer building **local-first AI agents, privacy-preserving static analysis, cross-platform mobile apps, and real-time computer vision**. From multi-provider LLM gateways ([FreeLLMAPI](https://github.com/Scempyyy/freellmapi)) and cloud audio ecosystems ([StereoHeaven](https://github.com/Scempyyy/stereoheaven)) to signed Android APKs ([EvoRyz](https://github.com/Scempyyy/EvoRyz), [Privacy Auditor](https://github.com/Scempyyy/privacy-auditor)) and 30 zero-dependency Python utilities.
 
-```json
-{
-  "name": "Pranav Sharma",
-  "handle": "@Scempyyy",
-  "focus": [
-    "Mobile Architecture (Kotlin / Jetpack Compose / React Native)",
-    "AI Infrastructure & Voice Systems (FreeLLMAPI / Piper TTS / FastAPI)",
-    "Local-First Security & Static APK Analysis",
-    "Real-Time Computer Vision (OpenCV / MediaPipe 478)"
-  ],
-  "shipped": [
-    "StereoHeaven v1.0.3 (Web, PWA & Native Android APK)",
-    "EvoRyz v1.0.0 (Production APK)",
-    "Android Privacy Auditor v1.0.0 (Production APK)",
-    "FreeLLMAPI (34 Providers · 635 Endpoints)"
-  ],
-  "principle": "Understand the fundamentals. Build with intent. Ship reliably."
-}
-```
+<div align="center">
+  <a href="https://scempyy.me">
+    <img src="./assets/dashboard.svg" alt="Pranav Sharma — Systems Telemetry Dashboard" width="100%"/>
+  </a>
+</div>
 
 ---
 
